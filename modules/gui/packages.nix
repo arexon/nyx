@@ -18,7 +18,9 @@
     pkgs,
     config,
     ...
-  }: {
+  }: let
+    inherit (pkgs.stdenv.hostPlatform) isLinux isDarwin;
+  in {
     home.sessionVariables.SSH_AUTH_SOCK = "${config.home.homeDirectory}/.bitwarden-ssh-agent.sock";
 
     home.packages = with pkgs;
@@ -28,7 +30,7 @@
         localsend
         vscodium
       ]
-      ++ lib.optionals pkgs.stdenv.hostPlatform.isLinux [
+      ++ lib.optionals isLinux [
         gimp
         kdePackages.kdenlive
         totem # video thumbnails
@@ -43,7 +45,7 @@
         bitwarden-desktop
         losslesscut-bin
       ]
-      ++ lib.optionals pkgs.stdenv.hostPlatform.isDarwin [
+      ++ lib.optionals isDarwin [
       ];
   };
 }

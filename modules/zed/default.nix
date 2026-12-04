@@ -1,9 +1,9 @@
 {
-  flake.modules.darwin.gui = {
+  flake.modules.darwin.zed = {
     homebrew.casks = ["zed"];
   };
 
-  flake.modules.homeManager.gui = {
+  flake.modules.homeManager.zed = {
     config,
     lib,
     pkgs,

@@ -11,13 +11,16 @@
       gui
       helix
       niri
+      nixcord
       noctalia
       rex
       shell
+      spicetify
       stylix
       wayland-env
       wezterm
       xdg
+      zed
       zsa
     ];
 

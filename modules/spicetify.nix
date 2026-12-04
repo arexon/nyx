@@ -6,7 +6,7 @@
     };
   };
 
-  flake.modules.homeManager.gui = {
+  flake.modules.homeManager.spicetify = {
     inputs,
     pkgs,
     lib,

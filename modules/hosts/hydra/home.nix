@@ -9,9 +9,12 @@
     gui
     helix
     mac-app-util
+    nixcord
     rex
     shell
+    spicetify
     stylix
     xdg
+    zed
   ];
 }

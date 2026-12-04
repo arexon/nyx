@@ -7,5 +7,6 @@
     gaming
     rex
     stylix
+    zed
   ];
 }

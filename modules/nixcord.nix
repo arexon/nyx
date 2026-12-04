@@ -6,7 +6,7 @@
     };
   };
 
-  flake.modules.homeManager.gui = {config, ...}: {
+  flake.modules.homeManager.nixcord = {config, ...}: {
     imports = [inputs.nixcord.homeModules.nixcord];
 
     programs.nixcord = {

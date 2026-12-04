@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.gui = {
+  flake.modules.homeManager.zed = {
     programs.zed-editor.mutableUserKeymaps = false;
     xdg.configFile."zed/keymap.json".force = true;
 

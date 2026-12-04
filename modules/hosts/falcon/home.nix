@@ -6,6 +6,7 @@
       core
       fonts
       gaming
+      ghostty
       git
       gui
       helix

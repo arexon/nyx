@@ -28,6 +28,7 @@
         blockbench
         firefox
         localsend
+        losslesscut-bin
         vscodium
       ]
       ++ lib.optionals isLinux [
@@ -43,7 +44,6 @@
         mpv
         obs-studio
         bitwarden-desktop
-        losslesscut-bin
       ]
       ++ lib.optionals isDarwin [
       ];

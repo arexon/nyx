@@ -33,6 +33,7 @@
         autoMemoryEnabled = false;
         spinnerTipsEnabled = false;
         awaySummaryEnabled = false;
+        idleCompaction = false;
         theme = "dark-ansi";
 
         hooks.SessionStart = [

@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos."hosts/leviathan" = {
+  den.aspects.leviathan.nixos = {
     disko.devices = {
       disk = {
         main = {

@@ -6,7 +6,7 @@
     };
   };
 
-  flake.modules.nixos.agenix = {pkgs, ...}: {
+  den.aspects.agenix.nixos = {pkgs, ...}: {
     imports = [inputs.agenix.nixosModules.default];
 
     nixpkgs.overlays = [inputs.agenix.overlays.default];

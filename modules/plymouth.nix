@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.plymouth = {
+  den.aspects.plymouth.nixos = {
     stylix.targets.plymouth.enable = true;
 
     boot = {

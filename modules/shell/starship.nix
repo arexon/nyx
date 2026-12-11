@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.shell = {
+  den.aspects.shell.homeManager = {
     stylix.targets.starship.enable = true;
 
     programs.starship = {

@@ -6,7 +6,7 @@
     };
   };
 
-  flake.modules.nixos.niri = {
+  den.aspects.niri.nixos = {
     lib,
     pkgs,
     config,
@@ -57,7 +57,7 @@
     };
   };
 
-  flake.modules.homeManager.niri = {
+  den.aspects.niri.homeManager = {
     pkgs,
     config,
     lib,

@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.xdg = {
+  den.aspects.xdg.homeManager = {
     config,
     lib,
     pkgs,

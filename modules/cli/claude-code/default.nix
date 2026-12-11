@@ -6,7 +6,7 @@
     };
   };
 
-  flake.modules.homeManager.cli = {
+  den.aspects.cli.homeManager = {
     pkgs,
     lib,
     config,

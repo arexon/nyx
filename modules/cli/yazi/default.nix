@@ -1,5 +1,9 @@
 {
-  flake.modules.homeManager.cli = {pkgs, ...}: {
+  den.aspects.cli.homeManager = {
+    lib,
+    pkgs,
+    ...
+  }: {
     stylix.targets.yazi.enable = true;
 
     programs.yazi = {
@@ -11,7 +15,7 @@
       # Due to home.stateVersion being 25.11
       shellWrapperName = "y";
       initLua = ./init.lua;
-      theme.icon.dirs = [
+      theme.icon.dirs = lib.mkBefore [
         {
           name = ".config";
           text = "";

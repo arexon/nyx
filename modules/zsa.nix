@@ -1,9 +1,9 @@
 {
-  flake.modules.nixos.zsa = {
+  den.aspects.zsa.nixos = {
     hardware.keyboard.zsa.enable = true;
   };
 
-  flake.modules.homeManager.zsa = {pkgs, ...}: {
+  den.aspects.zsa.homeManager = {pkgs, ...}: {
     home.packages = with pkgs; [keymapp];
   };
 }

@@ -1,15 +1,15 @@
 let
   stateVersion = "26.05";
 in {
-  flake.modules.homeManager.core = {
+  den.aspects.core.homeManager = {
     home = {inherit stateVersion;};
   };
 
-  flake.modules.nixos.core = {
+  den.aspects.core.nixos = {
     system = {inherit stateVersion;};
   };
 
-  flake.modules.darwin.core = {
+  den.aspects.core.darwin = {
     system.stateVersion = 7;
   };
 }

@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.v-rising = {
+  den.aspects.v-rising.nixos = {
     pkgs,
     lib,
     ...

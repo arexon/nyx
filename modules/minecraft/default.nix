@@ -4,7 +4,7 @@
     inputs.nixpkgs.follows = "nixpkgs";
   };
 
-  flake.modules.nixos.minecraft = {
+  den.aspects.minecraft.nixos = {
     pkgs,
     lib,
     ...

@@ -10,10 +10,10 @@ in {
     helix.url = "github:helix-editor/helix";
   };
 
-  flake.modules.nixos.core = cache;
-  flake.modules.darwin.core = cache;
+  den.aspects.core.nixos = cache;
+  den.aspects.core.darwin = cache;
 
-  flake.modules.homeManager.helix = {
+  den.aspects.helix.homeManager = {
     lib,
     pkgs,
     ...

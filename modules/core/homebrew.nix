@@ -17,7 +17,7 @@
     };
   };
 
-  flake.modules.darwin.core = {
+  den.aspects.core.darwin = {
     config,
     lib,
     ...

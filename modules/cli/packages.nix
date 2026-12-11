@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.cli = {
+  den.aspects.cli.homeManager = {
     lib,
     pkgs,
     ...
@@ -27,6 +27,7 @@
         uv
         tmux
         watchexec
+        rsync
       ]
       ++ lib.optionals pkgs.stdenv.hostPlatform.isDarwin [
         mole-cleaner

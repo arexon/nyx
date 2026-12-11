@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.shell = {pkgs, ...}: {
+  den.aspects.shell.homeManager = {pkgs, ...}: {
     stylix.targets.fish.enable = true;
 
     programs.fish = {

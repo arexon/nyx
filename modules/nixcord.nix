@@ -6,7 +6,7 @@
     };
   };
 
-  flake.modules.homeManager.nixcord = {config, ...}: {
+  den.aspects.nixcord.homeManager = {config, ...}: {
     imports = [inputs.nixcord.homeModules.nixcord];
 
     programs.nixcord = {

@@ -14,7 +14,7 @@
     };
   };
 
-  flake.modules.nixos.gaming = {pkgs, ...}: {
+  den.aspects.gaming.nixos = {pkgs, ...}: {
     nixpkgs.overlays = [inputs.proton-cachyos.overlays.default];
 
     programs.steam = {
@@ -26,7 +26,7 @@
     };
   };
 
-  flake.modules.darwin.gaming = {
+  den.aspects.gaming.darwin = {
     nix-homebrew.taps."NotProtonNot/homebrew-notproton" = inputs.homebrew-notproton;
 
     homebrew.casks = [
@@ -37,7 +37,7 @@
     ];
   };
 
-  flake.modules.homeManager.gaming = {
+  den.aspects.gaming.homeManager = {
     lib,
     pkgs,
     ...

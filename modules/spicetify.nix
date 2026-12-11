@@ -1,4 +1,4 @@
-{
+{inputs, ...}: {
   flake-file.inputs = {
     spicetify = {
       url = "github:Gerg-L/spicetify-nix";
@@ -6,8 +6,7 @@
     };
   };
 
-  flake.modules.homeManager.spicetify = {
-    inputs,
+  den.aspects.spicetify.homeManager = {
     pkgs,
     lib,
     ...

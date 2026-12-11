@@ -8,7 +8,7 @@ in {
     };
   };
 
-  flake.modules.nixos.stylix = {pkgs, ...}: {
+  den.aspects.stylix.nixos = {pkgs, ...}: {
     imports = [inputs.stylix.nixosModules.stylix];
 
     stylix = {
@@ -18,7 +18,7 @@ in {
     };
   };
 
-  flake.modules.darwin.stylix = {pkgs, ...}: {
+  den.aspects.stylix.darwin = {pkgs, ...}: {
     imports = [inputs.stylix.darwinModules.stylix];
 
     stylix = {
@@ -28,7 +28,7 @@ in {
     };
   };
 
-  flake.modules.homeManager.stylix = {config, ...}: {
+  den.aspects.stylix.homeManager = {config, ...}: {
     stylix = {
       autoEnable = false;
       fonts = {
@@ -40,7 +40,7 @@ in {
     };
   };
 
-  flake.modules.homeManager.gui = {
+  den.aspects.gui.homeManager = {
     lib,
     pkgs,
     ...

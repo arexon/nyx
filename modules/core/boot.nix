@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.core = {
+  den.aspects.core.nixos = {
     boot.loader = {
       systemd-boot = {
         enable = true;

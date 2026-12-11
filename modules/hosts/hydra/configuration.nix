@@ -1,12 +1,33 @@
-{config, ...}: {
-  flake.modules.darwin."hosts/hydra".imports = with config.flake.modules.darwin; [
-    core
-    shell
-    arexon
-    gui
-    gaming
-    rex
-    stylix
-    zed
-  ];
+{
+  den,
+  inputs,
+  ...
+}: {
+  den.hosts.aarch64-darwin.hydra = {
+    instantiate = inputs.nix-darwin.lib.darwinSystem;
+    users.arexon = {};
+  };
+
+  den.aspects.hydra = {
+    includes = with den.aspects; [
+      cli
+      core
+      fonts
+      gaming
+      git
+      gui
+      helix
+      nixcord
+      rex
+      shell
+      spicetify
+      stylix
+      xdg
+      zed
+    ];
+
+    darwin = {lib, ...}: {
+      nixpkgs.hostPlatform = lib.mkDefault "aarch64-darwin";
+    };
+  };
 }

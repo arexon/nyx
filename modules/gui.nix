@@ -1,5 +1,5 @@
 {
-  flake.modules.darwin.gui = {
+  den.aspects.gui.darwin = {
     nixpkgs.config.permittedInsecurePackages = ["electron-39.8.10"];
 
     homebrew.casks = [
@@ -13,7 +13,7 @@
     ];
   };
 
-  flake.modules.homeManager.gui = {
+  den.aspects.gui.homeManager = {
     lib,
     pkgs,
     config,

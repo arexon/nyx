@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.fonts = {pkgs, ...}: {
+  den.aspects.fonts.homeManager = {pkgs, ...}: {
     stylix.targets = {
       font-packages.enable = true;
       fontconfig.enable = true;

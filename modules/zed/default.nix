@@ -1,9 +1,9 @@
 {
-  flake.modules.darwin.zed = {
+  den.aspects.zed.darwin = {
     homebrew.casks = ["zed"];
   };
 
-  flake.modules.homeManager.zed = {
+  den.aspects.zed.homeManager = {
     config,
     lib,
     pkgs,

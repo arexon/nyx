@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.amdgpu = {pkgs, ...}: {
+  den.aspects.amdgpu.nixos = {pkgs, ...}: {
     hardware.graphics = {
       enable = true;
       extraPackages = with pkgs; [

@@ -20,17 +20,17 @@
     };
   };
 in {
-  flake.modules.nixos.core = {
+  den.aspects.core.nixos = {
     imports = [common];
     nix.gc.dates = "weekly";
   };
 
-  flake.modules.darwin.core = {
+  den.aspects.core.darwin = {
     imports = [common];
     nix.gc.interval.Weekday = 0;
   };
 
-  flake.modules.homeManager.core = {
+  den.aspects.core.homeManager = {
     pkgs,
     config,
     ...

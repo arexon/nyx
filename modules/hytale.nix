@@ -6,7 +6,7 @@
     };
   };
 
-  flake.modules.nixos.hytale = {
+  den.aspects.hytale.nixos = {
     pkgs,
     config,
     ...

@@ -1,6 +1,7 @@
-{self, ...}: {
-  flake.modules.nixos.core = self.modules.nixos.sudo;
-  flake.modules.nixos.sudo = {
+{den, ...}: {
+  den.aspects.core.includes = [den.aspects.sudo];
+
+  den.aspects.sudo.nixos = {
     security.doas = {
       enable = true;
       extraRules = [
@@ -13,8 +14,7 @@
     };
   };
 
-  flake.modules.darwin.core = self.modules.darwin.sudo;
-  flake.modules.darwin.sudo = {
+  den.aspects.sudo.darwin = {
     security.pam.services.sudo_local = {
       enable = true;
       touchIdAuth = true;

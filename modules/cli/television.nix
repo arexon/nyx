@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.cli = {
+  den.aspects.cli.homeManager = {
     programs = {
       television = {
         enable = true;

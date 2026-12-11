@@ -1,28 +1,24 @@
-let
+{den, ...}: let
   name = "arexon";
   email = "me@arexon.dev";
   publicSshKey = builtins.readFile ./public-ssh-key.pub;
 in {
-  flake.modules.nixos.arexon = {
-    username = name;
-    users.users.arexon = {
-      isNormalUser = true;
-      extraGroups = ["wheel"];
-      openssh.authorizedKeys.keys = [publicSshKey];
-    };
-  };
+  den.aspects.arexon = {
+    includes = [
+      den.batteries.define-user
+      den.batteries.host-aspects
+    ];
 
-  flake.modules.darwin.arexon = {
-    username = name;
-    system.primaryUser = name;
-    users.users.${name} = {
-      name = name;
-      home = "/Users/${name}";
-    };
-  };
+    provides.to-hosts = {
+      nixos.users.users.${name} = {
+        extraGroups = ["wheel"];
+        openssh.authorizedKeys.keys = [publicSshKey];
+      };
 
-  flake.modules.homeManager.arexon = {
-    programs.git = {
+      darwin.system.primaryUser = name;
+    };
+
+    homeManager.programs.git = {
       settings.user = {inherit name email;};
       signing.key = publicSshKey;
     };

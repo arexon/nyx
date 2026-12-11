@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.sound = {
+  den.aspects.sound.nixos = {
     services.pipewire = {
       enable = true;
       alsa.enable = true;

@@ -1,7 +1,7 @@
 let
   gitignore = "git/.gitignore";
 in {
-  flake.modules.homeManager.git = {config, ...}: {
+  den.aspects.git.homeManager = {config, ...}: {
     xdg.configFile.${gitignore}.text = ''
       playground/
       dev.nu

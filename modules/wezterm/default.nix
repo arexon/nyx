@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.wezterm = {pkgs, ...}: {
+  den.aspects.wezterm.homeManager = {pkgs, ...}: {
     stylix.targets.wezterm.enable = true;
 
     xdg = {

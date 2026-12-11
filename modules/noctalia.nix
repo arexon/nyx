@@ -6,7 +6,7 @@
     };
   };
 
-  flake.modules.homeManager.noctalia = {
+  den.aspects.noctalia.homeManager = {
     config,
     lib,
     pkgs,

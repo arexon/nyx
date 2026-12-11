@@ -8,7 +8,7 @@ in {
     };
   };
 
-  flake.modules.nixos.rex = {
+  den.aspects.rex.nixos = {
     imports = [inputs.rex.nixosModules.default];
 
     services.rex.loginServer = {
@@ -21,13 +21,13 @@ in {
 
   # The NixOS module adds the ssh guard to /etc/ssh/ssh_config. nix-darwin has no Rex
   # module, so add the guard to the system ssh config here.
-  flake.modules.darwin.rex = {pkgs, ...}: {
+  den.aspects.rex.darwin = {pkgs, ...}: {
     programs.ssh.extraConfig = ''
       Include ${inputs.rex.packages.${pkgs.stdenv.hostPlatform.system}.rex}/share/rex/ssh_config.d/50-rex.conf
     '';
   };
 
-  flake.modules.homeManager.rex = {
+  den.aspects.rex.homeManager = {
     imports = [inputs.rex.homeManagerModules.default];
 
     programs.rex = {

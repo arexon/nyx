@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.core = {
+  den.aspects.core.nixos = {
     documentation.enable = false;
   };
 }

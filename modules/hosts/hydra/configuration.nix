@@ -17,7 +17,6 @@
       git
       gui
       helix
-      nixcord
       rex
       shell
       spicetify

@@ -15,7 +15,6 @@
       helix
       kernel
       niri
-      nixcord
       noctalia
       plymouth
       rex

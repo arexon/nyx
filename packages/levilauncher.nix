@@ -6,11 +6,11 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "levilauncher";
-  version = "1.2.0-beta.2";
+  version = "1.2.0-beta.6";
 
   src = fetchurl {
     url = "https://github.com/LiteLDev/LeviLauncher/releases/download/v${finalAttrs.version}/LeviLauncher-macos-arm64-installer.dmg";
-    hash = "sha256-gmJnKMTIH3ktGQ8dT+L8/zwrb2HVphWaxEp5iNfQcv0=";
+    hash = "sha256-njnbO9EP+jSYHnjNE6tJQ2m6a3bAIOOm+hWIX5NPmYk=";
   };
 
   nativeBuildInputs = [undmg];

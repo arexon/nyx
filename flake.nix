@@ -66,6 +66,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs-discord-phoenix = {
+      url = "github:NixOS/nixpkgs?ref=refs/pull/600743/head";
+      flake = false;
+    };
     noctalia = {
       url = "github:noctalia-dev/noctalia";
       inputs.nixpkgs.follows = "nixpkgs";

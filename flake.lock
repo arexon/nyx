@@ -596,6 +596,23 @@
         "type": "github"
       }
     },
+    "nixpkgs-discord-phoenix": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796989200,
+        "narHash": "sha256-Ku6O9Je7w0oTVuDX57XrkTYoXzgbni2z4nZjn/aZBJY=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "5e392d683bf8d81462b23a7891e93151b51e63b2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/pull/600743/head",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs-stable": {
       "locked": {
         "lastModified": 1796759870,
@@ -747,6 +764,7 @@
         "nix-darwin": "nix-darwin",
         "nix-minecraft": "nix-minecraft",
         "nixpkgs": "nixpkgs_5",
+        "nixpkgs-discord-phoenix": "nixpkgs-discord-phoenix",
         "noctalia": "noctalia",
         "pkgs-by-name-for-flake-parts": "pkgs-by-name-for-flake-parts",
         "proton-cachyos": "proton-cachyos",

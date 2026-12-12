@@ -12,6 +12,7 @@
     includes = with den.aspects; [
       cli
       core
+      discord-phoenix
       fonts
       gaming
       git

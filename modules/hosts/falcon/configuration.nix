@@ -7,6 +7,7 @@
       bluetooth
       cli
       core
+      discord-phoenix
       fonts
       gaming
       ghostty

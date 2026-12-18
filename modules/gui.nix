@@ -7,7 +7,7 @@
       "bitwarden"
       "obs"
       "vorssaint"
-      "abue-ammar/tinycast/tinycast"
+      "tinycast"
       "tailscale-app"
       "handbrake-app"
     ];

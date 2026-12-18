@@ -173,7 +173,7 @@
         "type": "github"
       }
     },
-    "flake-compat_2": {
+    "flake-compat": {
       "flake": false,
       "locked": {
         "lastModified": 1747046372,
@@ -224,7 +224,7 @@
         "type": "github"
       }
     },
-    "flake-parts_3": {
+    "flake-parts_2": {
       "inputs": {
         "nixpkgs-lib": [
           "stylix",
@@ -394,11 +394,11 @@
     "homebrew-notproton": {
       "flake": false,
       "locked": {
-        "lastModified": 1795997868,
-        "narHash": "sha256-dw3GpXz1Mr4L9YFLSg1o6mDxRBUksOhJ6MTjdRUQ8Es=",
+        "lastModified": 1797040723,
+        "narHash": "sha256-LO2VpjyXHkpZiPFITeg6t9KB+hiZrdl7d5IHiQx17fo=",
         "owner": "NotProtonNot",
         "repo": "homebrew-notproton",
-        "rev": "b5d7d2ad2cc5228d533da3aa21ea13b398f71494",
+        "rev": "4f279a1c992ca198b5ccc5d2d468d69fa722dd00",
         "type": "github"
       },
       "original": {
@@ -544,11 +544,11 @@
     },
     "nix-minecraft": {
       "inputs": {
-        "flake-compat": "flake-compat_2",
+        "flake-compat": "flake-compat",
         "nixpkgs": [
           "nixpkgs"
         ],
-        "systems": "systems_3"
+        "systems": "systems"
       },
       "locked": {
         "lastModified": 1797000092,
@@ -583,11 +583,11 @@
     "nixpkgs-discord-phoenix": {
       "flake": false,
       "locked": {
-        "lastModified": 1796989200,
-        "narHash": "sha256-Ku6O9Je7w0oTVuDX57XrkTYoXzgbni2z4nZjn/aZBJY=",
+        "lastModified": 1797446700,
+        "narHash": "sha256-kkkHO/zPEG1hWZNTrG14/hRWtE71jQVaBN4SXbM5w8E=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "5e392d683bf8d81462b23a7891e93151b51e63b2",
+        "rev": "a7fd80ac28d776cc74469099e218c4595cc6b0da",
         "type": "github"
       },
       "original": {
@@ -613,7 +613,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_5": {
+    "nixpkgs_2": {
       "locked": {
         "lastModified": 1796840808,
         "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
@@ -746,7 +746,7 @@
         "niri": "niri",
         "nix-darwin": "nix-darwin",
         "nix-minecraft": "nix-minecraft",
-        "nixpkgs": "nixpkgs_5",
+        "nixpkgs": "nixpkgs_2",
         "nixpkgs-discord-phoenix": "nixpkgs-discord-phoenix",
         "noctalia": "noctalia",
         "pkgs-by-name-for-flake-parts": "pkgs-by-name-for-flake-parts",
@@ -782,7 +782,7 @@
         "nixpkgs": [
           "nixpkgs"
         ],
-        "systems": "systems_4"
+        "systems": "systems_2"
       },
       "locked": {
         "lastModified": 1796562189,
@@ -805,13 +805,13 @@
         "base16-helix": "base16-helix",
         "base16-vim": "base16-vim",
         "firefox-gnome-theme": "firefox-gnome-theme",
-        "flake-parts": "flake-parts_3",
+        "flake-parts": "flake-parts_2",
         "gnome-shell": "gnome-shell",
         "nixpkgs": [
           "nixpkgs"
         ],
         "nur": "nur",
-        "systems": "systems_5",
+        "systems": "systems_3",
         "tinted-kitty": "tinted-kitty",
         "tinted-schemes": "tinted-schemes",
         "tinted-tmux": "tinted-tmux",
@@ -831,7 +831,7 @@
         "type": "github"
       }
     },
-    "systems_3": {
+    "systems": {
       "locked": {
         "lastModified": 1681028828,
         "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
@@ -846,7 +846,7 @@
         "type": "github"
       }
     },
-    "systems_4": {
+    "systems_2": {
       "locked": {
         "lastModified": 1791244623,
         "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
@@ -861,7 +861,7 @@
         "type": "github"
       }
     },
-    "systems_5": {
+    "systems_3": {
       "locked": {
         "lastModified": 1774449309,
         "narHash": "sha256-brhZ8DmuGtzkCYHJg4HEd602amKm89Y9ytsFZ5uWD1w=",

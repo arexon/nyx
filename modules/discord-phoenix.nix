@@ -7,9 +7,7 @@
   };
 
   den.aspects.discord-phoenix.homeManager = {pkgs, ...}: let
-    discord-phoenix = pkgs.callPackage "${inputs.nixpkgs-discord-phoenix}/pkgs/by-name/di/discord-phoenix/package.nix" {
-      inherit discord-phoenix;
-    };
+    discord-phoenix = pkgs.callPackage "${inputs.nixpkgs-discord-phoenix}/pkgs/by-name/di/discord-phoenix/package.nix" {};
   in {
     home.packages = [discord-phoenix];
   };

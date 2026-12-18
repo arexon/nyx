@@ -9,7 +9,6 @@
       "vorssaint"
       "tinycast"
       "tailscale-app"
-      "handbrake-app"
     ];
   };
 
@@ -29,7 +28,6 @@
         firefox
         localsend
         losslesscut-bin
-        vscodium
       ]
       ++ lib.optionals isLinux [
         gimp

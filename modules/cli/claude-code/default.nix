@@ -1,11 +1,4 @@
-{inputs, ...}: {
-  flake-file.inputs = {
-    agent-style = {
-      url = "github:yzhao062/agent-style";
-      flake = false;
-    };
-  };
-
+{
   den.aspects.cli.homeManager = {
     pkgs,
     lib,
@@ -22,11 +15,6 @@
     programs.claude-code = {
       enable = true;
       context = ./CLAUDE.md;
-
-      skills = {
-        agent-style = "${inputs.agent-style}/agents/anthropic-skill";
-        api-docs = ./skills/api-docs;
-      };
 
       mutableSettings = true;
       settings = {

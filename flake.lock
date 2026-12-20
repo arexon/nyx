@@ -20,22 +20,6 @@
         "type": "github"
       }
     },
-    "agent-style": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1794632147,
-        "narHash": "sha256-7DuiZCQLVADKOMM6Fk2gSXngiQdPXK+U1pY9B3Gywjc=",
-        "owner": "yzhao062",
-        "repo": "agent-style",
-        "rev": "bec03e7ee2d4dfad3b55b879cdd003a59099aa84",
-        "type": "github"
-      },
-      "original": {
-        "owner": "yzhao062",
-        "repo": "agent-style",
-        "type": "github"
-      }
-    },
     "base16": {
       "inputs": {
         "fromYaml": "fromYaml"
@@ -729,7 +713,6 @@
     "root": {
       "inputs": {
         "agenix": "agenix",
-        "agent-style": "agent-style",
         "den": "den",
         "disko": "disko",
         "flake-file": "flake-file",

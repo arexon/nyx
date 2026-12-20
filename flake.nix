@@ -8,10 +8,6 @@
       url = "github:ryantm/agenix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    agent-style = {
-      url = "github:yzhao062/agent-style";
-      flake = false;
-    };
     den.url = "github:denful/den/latest";
     disko = {
       url = "github:nix-community/disko";

@@ -1,4 +1,10 @@
-{inputs, ...}: {
+{
+  config,
+  inputs,
+  ...
+}: let
+  inherit (config.arexon) name;
+in {
   flake-file.inputs.nix-minecraft = {
     url = "github:Infinidoge/nix-minecraft";
     inputs.nixpkgs.follows = "nixpkgs";
@@ -14,7 +20,7 @@
     nixpkgs.overlays = [inputs.nix-minecraft.overlay];
 
     # tmux console: tmux -S /run/minecraft/main.sock attach
-    users.users.arexon.extraGroups = ["minecraft"];
+    users.users.${name}.extraGroups = ["minecraft"];
 
     services.minecraft-servers = {
       enable = true;

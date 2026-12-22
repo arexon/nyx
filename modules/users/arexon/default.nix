@@ -1,9 +1,22 @@
-{den, ...}: let
+{
+  den,
+  lib,
+  ...
+}: let
   name = "arexon";
-  email = "me@arexon.dev";
+  domain = "arexon.dev";
+  email = "me@${domain}";
+  did = "did:plc:zapw42b4yzzjy36ktpamvbha";
   publicSshKey = builtins.readFile ./public-ssh-key.pub;
 in {
-  den.aspects.arexon = {
+  options.arexon = lib.mkOption {
+    description = "arexon's identity, for modules outside this aspect that need it.";
+    type = lib.types.attrsOf lib.types.str;
+    readOnly = true;
+    default = {inherit name domain email did;};
+  };
+
+  config.den.aspects.arexon = {
     includes = [
       den.batteries.define-user
       den.batteries.host-aspects

@@ -1,8 +1,11 @@
 {
+  config,
   den,
   inputs,
   ...
-}: {
+}: let
+  inherit (config.arexon) did domain email;
+in {
   flake-file.inputs = {
     tangled.url = "git+https://tangled.org/did:plc:j5hmlfdrwkvtxm7cjmu7j2is";
   };
@@ -21,13 +24,13 @@
         environmentFile = config.age.secrets.knot-environment.path;
         settings = {
           server = {
-            hostname = "knot.arexon.dev";
-            admins = ["did:plc:zapw42b4yzzjy36ktpamvbha"];
+            hostname = "knot.${domain}";
+            admins = [did];
           };
           atproto.plc_directory = "https://plc.directory";
           # SHA-256 repos can't push to or fetch from SHA-1 hosts like GitHub.
           git.object_format = "sha1";
-          contact.email = "me@arexon.dev";
+          contact.email = email;
           xrpc = {
             trusted_proxy_header = "x-forwarded-for";
             trusted_proxies = ["127.0.0.1" "::1"];

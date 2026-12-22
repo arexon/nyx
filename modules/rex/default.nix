@@ -1,4 +1,9 @@
-{inputs, ...}: let
+{
+  config,
+  inputs,
+  ...
+}: let
+  inherit (config.arexon) name;
   tailscaleLogin = "tailscale:arexon@github";
 in {
   flake-file.inputs = {
@@ -14,8 +19,8 @@ in {
     services.rex.loginServer = {
       enable = true;
       tailscaleServe.enable = true;
-      accounts.arexon.principals = [tailscaleLogin];
-      defaults.${tailscaleLogin} = "arexon";
+      accounts.${name}.principals = [tailscaleLogin];
+      defaults.${tailscaleLogin} = name;
     };
   };
 

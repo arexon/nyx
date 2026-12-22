@@ -16,6 +16,7 @@
     ];
 
     age.secrets = {
+      knot-environment.file = ../secrets/knot-environment.age;
       pds-environment.file = ../secrets/pds-environment.age;
       restic-password.file = ../secrets/restic-password.age;
       restic-r2-environment.file = ../secrets/restic-r2-environment.age;

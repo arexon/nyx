@@ -17,8 +17,23 @@
         # and optionally PDS_EMAIL_SMTP_URL + PDS_EMAIL_FROM_ADDRESS.
         environmentFiles = [config.age.secrets.pds-environment.path];
         pdsadmin.enable = true;
-        settings.PDS_HOSTNAME = "pds.arexon.dev";
+        settings = {
+          PDS_HOSTNAME = "pds.arexon.dev";
+          # Relays and indexes to announce the PDS to on startup. Tangled reads
+          # from its own index rather than bsky.network.
+          PDS_CRAWLERS = lib.concatStringsSep "," [
+            "https://bsky.network"
+            "https://index.tangled.network"
+            "https://europe.firehose.network"
+            "https://northamerica.firehose.network"
+            "https://asia.firehose.network"
+          ];
+        };
       };
+
+      systemd.services.bluesky-pds.restartTriggers = [
+        (builtins.hashFile "sha256" config.age.secrets.pds-environment.file)
+      ];
 
       # Handles on *.pds.arexon.dev get certificates on first use, but only for
       # names the PDS confirms it hosts.

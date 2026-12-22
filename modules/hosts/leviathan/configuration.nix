@@ -15,6 +15,7 @@
       shell
       stylix
       tailscale
+      tangled-knot
       v-rising
       xdg
     ];

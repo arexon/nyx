@@ -10,6 +10,7 @@
       git
       helix
       minecraft
+      pds
       rex
       shell
       stylix

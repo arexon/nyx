@@ -378,11 +378,11 @@
     "homebrew-notproton": {
       "flake": false,
       "locked": {
-        "lastModified": 1797040723,
-        "narHash": "sha256-LO2VpjyXHkpZiPFITeg6t9KB+hiZrdl7d5IHiQx17fo=",
+        "lastModified": 1797797911,
+        "narHash": "sha256-+ZxQ1lbdh1fqYVgvtONlymxaH/dJuvm0JixiTEpse84=",
         "owner": "NotProtonNot",
         "repo": "homebrew-notproton",
-        "rev": "4f279a1c992ca198b5ccc5d2d468d69fa722dd00",
+        "rev": "47c865a350b46f67611828fcad3ba81f56684597",
         "type": "github"
       },
       "original": {

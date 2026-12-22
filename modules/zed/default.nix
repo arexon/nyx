@@ -45,7 +45,8 @@
         "deno"
         "git-firefly"
         "editorconfig"
-        "justfile"
+        "just"
+        "harper"
       ];
 
       userSettings = {
@@ -151,6 +152,11 @@
 
         # Zed otherwise downloads its own older Node for Node-based language servers.
         node.path = lib.getExe pkgs.nodejs_26;
+
+        lsp.harper-ls.binary = {
+          path = lib.getExe pkgs.harper;
+          arguments = ["--stdio"];
+        };
 
         file_types.JSONC = ["templ"];
 

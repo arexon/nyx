@@ -10,6 +10,7 @@
       git
       helix
       minecraft
+      multi-scrobbler
       pds
       rex
       shell

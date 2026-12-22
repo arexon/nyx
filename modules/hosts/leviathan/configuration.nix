@@ -12,7 +12,6 @@
       minecraft
       rex
       shell
-      ssh
       stylix
       tailscale
       v-rising
@@ -38,6 +37,11 @@
       boot.kernelPackages = pkgs.linuxPackages_latest;
 
       networking.useDHCP = lib.mkDefault true;
+
+      services.tangled.knot-rs.settings.server.ssh_listen_addr = "[::]:22";
+
+      # Agenix only finds the host key on its own while sshd is enabled.
+      age.identityPaths = ["/etc/ssh/ssh_host_ed25519_key"];
 
       nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
 
